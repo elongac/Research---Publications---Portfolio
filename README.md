@@ -25,6 +25,14 @@ Passionate about international standards, applied research, innovation and conti
 
 **Standards & Frameworks:** ISO, COSO, COBIT, SOX and IFRS.
 
+## Languages
+
+- **Spanish:** Native
+- **English:** Advanced (C1)
+- **Portuguese:** Intermediate
+- **French:** Intermediate
+- **Arabic:** Beginner (currently learning)
+
 **Professional Engagement:** Research Volunteer at Cloud Security Alliance (IAM Working Group). Member of ISACA, IIA, ICA (AICA) and other international professional communities.
 
 ## Portfolio
