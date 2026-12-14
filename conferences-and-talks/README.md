@@ -35,3 +35,7 @@ The proposed model provides a conceptual foundation for future empirical validat
 [Conference participation announcement](https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7505646273010581504)
 
 © 2026 Elizabeth Longa Cárcamo. All rights reserved.
+#### Supporting Documents
+
+- [Conference Presentation (PDF)](UNASAM-2026-Conference-Presentation.pdf)
+- [Official Acceptance Letter (PDF)](UNASAM-2026-Acceptance-Letter.pdf)
