@@ -28,7 +28,6 @@ The initiative integrates:
 
 The first cohort was delivered between August and September 2026 through ORONTIX Academy.
 
-## Public Reference
 ## Public References
 
 - [Risk Thinking Lab™ – LinkedIn Publication 1](https://lnkd.in/p/eaWuipJQ)
