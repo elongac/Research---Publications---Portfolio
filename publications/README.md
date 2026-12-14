@@ -19,4 +19,27 @@ This essay examines the distinction between automation and digital transformatio
 
 [Read the original essay](https://lnkd.in/em3qgiCc) | [Institutional publication announcement](https://es.linkedin.com/posts/instituto-de-investigaci%C3%B3n-jur%C3%ADdica-social-injuso_automatizar-no-es-transformar-riesgo-gobierno-activity-7503093556224368641-mrob)
 
+## Professional Articles & Thought Leadership
+
+A collection of my publicly available articles and professional reflections on finance, governance, risk management, cybersecurity, artificial intelligence and organizational transformation.
+
+### 2026
+
+| Publication | Date | Language | Original Source |
+|---|---|---|---|
+| La segregación de funciones también es una cuestión de poder | December 2026 | Spanish | [LinkedIn](https://lnkd.in/p/e5gq8W7E) |
+| La desigualdad intelectual en la era de la inteligencia artificial | December 2026 | Spanish | [LinkedIn](https://lnkd.in/p/eZUZ5nyU) |
+| ¿Quién gobierna las identidades no humanas? | December 2026 | Spanish | [LinkedIn](https://lnkd.in/p/ezhf7Jbs) |
+| AI is not my teacher | November 2026 | English | [LinkedIn](https://lnkd.in/p/eahGRq3v) |
+| The weight of a simple request | November 2026 | English | [LinkedIn](https://lnkd.in/p/eKcUXvVA) |
+| Innovation is not a personality trait. It is a discipline. | October 2026 | English | [LinkedIn](https://lnkd.in/p/ee5f3wx7) |
+| The risk we learn to ignore | October 2026 | English | [LinkedIn](https://lnkd.in/p/eCQp2Mr3) |
+| Risk is not an inventory | October 2026 | English | [LinkedIn](https://lnkd.in/p/eZQ3TFKq) |
+| One deception should not become one business decision | October 2026 | English | [LinkedIn](https://lnkd.in/p/eUh7ZHa5) |
+| If your Segregation of Duties program ends at the conflict matrix, it has barely begun | September 2026 | English | [LinkedIn](https://lnkd.in/p/eXyKGvjW) |
+| AI can make a decision in seconds. An organization may take months to figure out who held the keys | September 2026 | English | [LinkedIn](https://lnkd.in/p/eQG6Z_Hr) |
+| El silencio también gobierna | September 2026 | Spanish | [LinkedIn](https://lnkd.in/p/eThZACk8) |
+
+All publications are authored by Elizabeth Longa Cárcamo and listed in their original language. Links are provided to the original publications.
+
 © 2026 Elizabeth Longa Cárcamo. All rights reserved.
