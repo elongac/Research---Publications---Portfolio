@@ -13,16 +13,17 @@ A collection of academic presentations, conference contributions and professiona
 - **Speaker:** Elizabeth Carol Longa Cárcamo
 - **Institution:** Universidad Nacional Santiago Antúnez de Mayolo (UNASAM), Peru
 - **Event:** I Encuentro Internacional de Saberes Científicos
-- **Date:** September 9–11, 2026
+- **Conference dates:** September 9–11, 2026
 - **Role:** Independent Researcher and Speaker
 - **Format:** Virtual academic presentation
+- **Conference duration:** 40 academic hours
 - **Language:** Spanish
 
 #### Research Contribution
 
-The presentation explores how risk governance can support strategic decision-making in organizations undergoing digital transformation.
+This research examines how risk governance can support strategic decision-making in organizations undergoing digital transformation.
 
-The research proposes a conceptual model structured around five interconnected dimensions:
+Based on an integrative literature review and comparative thematic analysis, the research proposes a conceptual model structured around five interconnected dimensions:
 
 - Direction and accountability.
 - Risk appetite and risk criteria.
@@ -32,10 +33,19 @@ The research proposes a conceptual model structured around five interconnected d
 
 The proposed model provides a conceptual foundation for future empirical validation.
 
-[Conference participation announcement](https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7505646273010581504)
-
-© 2026 Elizabeth Longa Cárcamo. All rights reserved.
 #### Supporting Documents
 
-- [Conference Presentation (PDF)](UNASAM-2026-Conference-Presentation.pdf)
+- [Official Speaker Certificate (PDF)](UNASAM-2026-Speaker-Certificate.pdf)
 - [Official Acceptance Letter (PDF)](UNASAM-2026-Acceptance-Letter.pdf)
+- [Conference Presentation (PDF)](UNASAM-2026-Conference-Presentation.pdf)
+- [Conference Participation — LinkedIn](https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7505646273010581504)
+
+#### Institutional Recognition
+
+- Certificate issued: September 16, 2026.
+- Research Vice-Rectorate Resolution: No. 061-2026-UNASAM.
+- Certificate registration: 127-2026-DI.
+
+---
+
+© 2026 Elizabeth Longa Cárcamo. All rights reserved.
