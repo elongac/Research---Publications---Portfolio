@@ -29,9 +29,11 @@ The initiative integrates:
 The first cohort was delivered between August and September 2026 through ORONTIX Academy.
 
 ## Public Reference
+## Public References
 
-- [ORONTIX](https://www.orontix.com/)
-- [LinkedIn](https://www.linkedin.com/in/elizabethlongac/)
+- [Risk Thinking Lab™ – LinkedIn Publication 1](https://lnkd.in/p/eaWuipJQ)
+- [Risk Thinking Lab™ – LinkedIn Publication 2](https://lnkd.in/p/euMCPiKJ)
+- [ORONTIX – Official Website](https://www.orontix.com/)
 
 ## Intellectual Property and Confidentiality
 
