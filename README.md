@@ -1,0 +1,36 @@
+# Elizabeth Longa Cárcamo
+
+**CPC | CICO | Independent Researcher | Founder & CEO of ORONTIX**
+
+## About Me
+
+Public Accountant from Universidad del Pacífico, with completed Master's studies in Cybersecurity and Information Management at UPC.
+
+My professional background integrates finance, accounting, governance, risk, compliance, cybersecurity and business transformation.
+
+I have led the functional design and implementation of enterprise systems, including Identity and Access Management (IAM), Segregation of Duties (SoD), financial information systems, process automation and Robotic Process Automation (RPA).
+
+My experience spans the entire solution lifecycle, from business requirements and functional design to testing, deployment, operational stabilization and continuous improvement.
+
+Passionate about international standards, applied research, innovation and continuous learning.
+
+## Expertise & Research
+
+- Finance, Accounting & Internal Control
+- Corporate Governance, Risk & Compliance
+- Business & Digital Transformation
+- Enterprise Systems Design & Implementation
+- Cybersecurity, Identity Governance & SoD
+- AI Governance, Digital Trust & Institutional Resilience
+
+**Standards & Frameworks:** ISO, COSO, COBIT, SOX and IFRS.
+
+**Professional Engagement:** Research Volunteer at Cloud Security Alliance (IAM Working Group). Member of ISACA, IIA, ICA (AICA) and other international professional communities.
+
+## Portfolio
+
+Independent research, publications, original frameworks, methodologies and functional solution designs.
+
+[LinkedIn](https://www.linkedin.com/in/elizabethlongac) | [ORONTIX](https://www.orontix.com)
+
+© 2026 Elizabeth Longa Cárcamo. All rights reserved.
