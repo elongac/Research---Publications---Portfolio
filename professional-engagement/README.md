@@ -30,7 +30,6 @@ Participation in an international professional congress focused on fraud prevent
 
 **Supporting Evidence**
 
-- [Official Participation Certificate](./2026-C360-Quito-Participation-Certificate.pdf)
 - [Professional Reflection – Quito 2026: Perspectivas que conectan](https://lnkd.in/p/e9SJRC49)
 
 ---
