@@ -41,4 +41,8 @@ Independent research, publications, original frameworks, methodologies and funct
 
 [LinkedIn](https://www.linkedin.com/in/elizabethlongac) | [ORONTIX](https://www.orontix.com)
 
+- [Publications](./publications/)
+- [Conferences & Talks](./conferences-and-talks/)
+- [Educational Initiatives – Risk Thinking Lab™](./educational-initiatives/risk-thinking-lab/)
+
 © 2026 Elizabeth Longa Cárcamo. All rights reserved.
