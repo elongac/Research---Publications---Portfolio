@@ -43,4 +43,4 @@ A collection of my publicly available articles and professional reflections on f
 
 All publications are authored by Elizabeth Longa Cárcamo and listed in their original language. Links are provided to the original publications.
 
-© 2026 Elizabeth Longa Cárcamo. All rights reserved.
+© 2026 Elizabeth Carol Longa Cárcamo. All rights reserved.
