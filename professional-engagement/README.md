@@ -35,4 +35,4 @@ Participation in an international professional congress focused on fraud prevent
 
 ---
 
-© 2026 Elizabeth Longa Cárcamo. All rights reserved.
+© 2026 Elizabeth Carol Longa Cárcamo. All rights reserved.
