@@ -1,4 +1,4 @@
-# Elizabeth Longa Cárcamo
+# Elizabeth Carol Longa Cárcamo
 
 **CPC | CICO | Independent Researcher | Founder & CEO of ORONTIX**
 
