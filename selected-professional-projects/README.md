@@ -22,6 +22,13 @@ Design and implementation of functional solutions for revenue recognition, finan
 
 [View project case study](regulatory-accounting-transformation.md)
 
+## 4. Corporate Governance & Cross-Functional Leadership
+
+Design and implementation of organizational governance mechanisms, management committees, internal control frameworks and cross-functional coordination structures.
+
+[View Project Case Study](corporate-governance-leadership.md)
+
+
 ## Confidentiality Notice
 
 These case studies describe my professional contribution at a conceptual and methodological level. No proprietary source code, confidential corporate information or internal system documentation is disclosed.
