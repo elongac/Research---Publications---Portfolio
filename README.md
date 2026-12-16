@@ -46,4 +46,4 @@ Independent research, publications, original frameworks, methodologies and funct
 - [Educational Initiatives – Risk Thinking Lab™](./educational-initiatives/risk-thinking-lab/)
 - [Professional Engagement & Events](./professional-engagement/)
 
-© 2026 Elizabeth Longa Cárcamo. All rights reserved.
+© 2026 Elizabeth Carol Longa Cárcamo. All rights reserved.
