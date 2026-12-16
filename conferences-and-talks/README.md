@@ -48,4 +48,4 @@ The proposed model provides a conceptual foundation for future empirical validat
 
 ---
 
-© 2026 Elizabeth Longa Cárcamo. All rights reserved.
+© 2026 Elizabeth Carol Longa Cárcamo. All rights reserved.
