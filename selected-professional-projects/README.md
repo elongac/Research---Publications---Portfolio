@@ -28,6 +28,11 @@ Design and implementation of organizational governance mechanisms, management co
 
 [View Project Case Study](corporate-governance-leadership.md)
 
+## 5. Tax Traceability & Financial Data Reconstruction
+
+Design and implementation of a preventive tax traceability model involving five years of historical revenue data, regulatory compliance, audit readiness and multidisciplinary project leadership.
+
+[View Project Case Study](tax-traceability-financial-data-reconstruction.md)
 
 ## Confidentiality Notice
 
