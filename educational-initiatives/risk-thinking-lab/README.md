@@ -38,4 +38,4 @@ The first cohort was delivered between August and September 2026 through ORONTIX
 
 This page documents my professional contribution. Course materials, participant information and assessment records are not publicly disclosed.
 
-© 2026 Elizabeth Longa Cárcamo. All rights reserved to the original content of this portfolio.
+© 2026 Elizabeth Carol Longa Cárcamo. All rights reserved to the original content of this portfolio.
