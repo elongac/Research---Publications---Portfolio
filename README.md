@@ -27,6 +27,14 @@ Passionate about international standards, applied research, innovation and conti
 
 **Professional Engagement:** Research Volunteer at Cloud Security Alliance (IAM Working Group). Member of ISACA, IIA, ICA (AICA) and other international professional communities.
 
+## Professional Credentials
+
+- Certified Public Accountant (CPA) – Peru
+- Certified Identity and Access Manager (CIAM) – Identity Management Institute (IMI), December 2026
+- Certified International Compliance Officer (CICO) – Instituto Oficiales Cumplimiento (IOC), July 2026
+- ISO 37001:2025 Internal Auditor Training – SGS, June 2026
+- ISO 37001:2025 Anti-Bribery Management Specialization – SGS, June 2026
+
 ## Languages
 
 - **Spanish:** Native
@@ -39,7 +47,7 @@ Passionate about international standards, applied research, innovation and conti
 
 Independent research, publications, original frameworks, methodologies and functional solution designs.
 
-[LinkedIn](https://www.linkedin.com/in/elizabethlongac) | [ORONTIX](https://www.orontix.com)
+[LinkedIn](https://www.linkedin.com/in/elizabethlongac) | [ORONTIX](https://www.orontix.com) | [ORCID](https://orcid.org/0000-0002-2518-0568)
 
 - [Publications](./publications/)
 - [Conferences & Talks](./conferences-and-talks/)
