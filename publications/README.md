@@ -27,6 +27,8 @@ A collection of my publicly available articles and professional reflections on f
 
 | Publication | Date | Language | Original Source |
 |---|---|---|---|
+| SoD: de la experiencia profesional a las aulas | December 2026 | Spanish | [LinkedIn](https://lnkd.in/p/gkzVgrd3) |
+| The Governance Gap in Agentic AI | December 2026 | English | [LinkedIn](https://lnkd.in/p/gH2hK68m) |
 | Governance Beyond Organizational Structures | December 2026 | English | [LinkedIn](https://lnkd.in/p/df-S_BGB) |
 | La segregación de funciones también es una cuestión de poder | December 2026 | Spanish | [LinkedIn](https://lnkd.in/p/e5gq8W7E) |
 | La desigualdad intelectual en la era de la inteligencia artificial | December 2026 | Spanish | [LinkedIn](https://lnkd.in/p/eZUZ5nyU) |
