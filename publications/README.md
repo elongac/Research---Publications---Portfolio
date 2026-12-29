@@ -54,12 +54,12 @@ All institutional publications and professional insights in this section are exc
 |---|---|---|---|---|
 | Privilege creep: cuando una llamada de cinco minutos puede generar meses de exposición al riesgo | December 2026 | Spanish | ORONTIX® | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7543350529024757760) |
 | SoD Foundation: del riesgo de negocio a la matriz | December 2026 | Spanish | ORONTIX® | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7540830962511921152) |
-| The Governance Gap in Agentic AI | December 2026 | English | ORONTIX® (Repost) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7539362176789233683) |
+| The Governance Gap in Agentic AI | December 2026 | English | ORONTIX® (LinkedIn Collaboration) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7539362176789233683) |
 | ORONTIX® Academy & Talks — 2027 | December 2026 | Spanish | ORONTIX® | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7538249299781025792) |
-| La segregación de funciones también es una cuestión de poder | December 2026 | Spanish | ORONTIX® (Repost) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7536947697400836096) |
+| La segregación de funciones también es una cuestión de poder | December 2026 | Spanish | ORONTIX® (LinkedIn Collaboration) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7536947697400836096) |
 | La suplencia terminó el viernes. El acceso seguía activo el lunes | December 2026 | Spanish | ORONTIX® | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7535799123304833024) |
 | No necesitamos pensar igual para tener una buena conversación | December 2026 | Spanish | ORONTIX® | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533900534538190848) |
-| Ocho personas, una idea y mucho por aprender | November 2026 | Spanish | ORONTIX® (Repost) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533180148141989889) |
+| Ocho personas, una idea y mucho por aprender | November 2026 | Spanish | ORONTIX® (LinkedIn Collaboration) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533180148141989889) |
 | Toda gran historia tiene una primera generación | November 2026 | Spanish | ORONTIX® | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7532089640309317633) |
 | Un acceso aprobado no siempre es adecuado | November 2026 | Spanish | ORONTIX® | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531363573344821249) |
 | La gobernanza no se mide por la cantidad de controles | November 2026 | Spanish | ORONTIX® | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7530640393600856064) |
