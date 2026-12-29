@@ -29,6 +29,7 @@ A collection of my publicly available articles and professional reflections on f
 
 | Publication | Date | Language | Original Source |
 |---|---|---|---|
+| ¿Cuántas excepciones autorizadas durante el cierre del año serán realmente revisadas en enero? | December 2026 | Spanish | [LinkedIn](https://lnkd.in/p/eUPkhc6B) |
 | An approved access is not necessarily a governed access | December 2026 | English | [LinkedIn](https://lnkd.in/p/ebZW58hB) |
 | SoD: de la experiencia profesional a las aulas | December 2026 | Spanish | [LinkedIn](https://lnkd.in/p/gkzVgrd3) |
 | The Governance Gap in Agentic AI | December 2026 | English | [LinkedIn](https://lnkd.in/p/gH2hK68m) |
